@@ -1,0 +1,6 @@
+export function isLastDayOfMonth(dateString: string): boolean {
+  if (!dateString) return false;
+  const date = new Date(dateString);
+  const nextDay = new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1);
+  return nextDay.getDate() === 1;
+}
