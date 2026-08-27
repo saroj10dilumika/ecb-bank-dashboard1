@@ -1,0 +1,49 @@
+import AddDataForm from '@/components/AddDataForm';
+
+export default function Dashboard() {
+  return (
+    <main className="min-h-screen bg-slate-950 text-slate-100 p-8 space-y-8">
+      <header className="border-b border-slate-800 pb-4">
+        <h1 className="text-3xl font-extrabold text-sky-400 tracking-wide">🏦 ECB BANK MANAGEMENT</h1>
+        <p className="text-slate-400 font-medium">MANAGER DASHBOARD</p>
+      </header>
+
+      <section className="bg-slate-900 p-4 rounded-xl flex flex-wrap gap-4 items-center border border-slate-800">
+        <div>
+          <label className="block text-xs text-slate-400">BRANCH</label>
+          <select className="bg-slate-800 p-2 rounded border border-slate-700 text-sm">
+            <option>All Branches</option>
+            <option>Tissamaharama</option>
+            <option>Debarwewa</option>
+            <option>Hambantota</option>
+            <option>Ambalantota</option>
+          </select>
+        </div>
+        <div>
+          <label className="block text-xs text-slate-400">YEAR</label>
+          <select className="bg-slate-800 p-2 rounded border border-slate-700 text-sm">
+            <option>2026</option>
+            <option>2025</option>
+          </select>
+        </div>
+      </section>
+
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="bg-slate-900 p-6 rounded-xl border-l-4 border-emerald-500">
+          <p className="text-sm text-slate-400 font-semibold">SLIP Target</p>
+          <h3 className="text-2xl font-bold">1,050 / 1,000</h3>
+          <span className="text-xs text-emerald-400 font-bold">105% Achieved</span>
+        </div>
+        <div className="bg-slate-900 p-6 rounded-xl border-l-4 border-yellow-500">
+          <p className="text-sm text-slate-400 font-semibold">CRI (Month-End)</p>
+          <h3 className="text-2xl font-bold">480 / 500</h3>
+          <span className="text-xs text-yellow-400 font-bold">96% Close Target</span>
+        </div>
+      </section>
+
+      <section className="max-w-xl">
+        <AddDataForm />
+      </section>
+    </main>
+  );
+}
